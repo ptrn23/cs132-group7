@@ -15,8 +15,8 @@
     <div class="w-2/5 pr-10">
         <p class="text-xl font-bold py-1.5 w-min px-4 bg-ac-light-pink rounded-full -rotate-3 -ml-4 -mb-3"> Overview </p>
 
-        <div class="bg-white/50 p-5 rounded-lg">
-            <p class="pb-3"> The Philippines, as an agricultural country, faces challenges regarding nutritional insecurity and economic disparity. Since the onset of the 2020 pandemic, food inflation has heavily impacted urban areas like the National Capital Region (NCR). While the common idea of inflation is frequently reported all over the news, there is a gap in understanding how this exact inflation affects markets and subsequently, how Filipinos choose to buy their food: do Filipinos struggle with weighing the price of nutrient-dense foods (e.g., fresh vegetables and fruits) versus calorie-dense staples (e.g., rice, rootcrops)? </p>
+        <div class="bg-white p-5 rounded-lg">
+            <p class="pb-3"> The Philippines, as an agricultural country, faces challenges regarding <span class="font-bold"> nutritional insecurity </span> and <span class="font-bold"> economic disparity </span>. Since the onset of the 2020 pandemic, <span class="font-bold"> food inflation </span> has heavily impacted urban areas like the National Capital Region (NCR). While the common idea of inflation is frequently reported all over the news, there is a gap in understanding <span class="font-bold"> how this exact inflation affects markets </span> and subsequently, how Filipinos choose to buy their food: <span class="font-bold"> do Filipinos struggle with weighing the price of nutrient-dense foods (e.g., fresh vegetables and fruits) versus calorie-dense staples (e.g., rice, rootcrops)? </span> </p>
     
             <div class="flex justify-center gap-x-5">
             <img src={Two} alt="Zero Hunger" class="w-40 h-40 rounded-xl"/>
@@ -27,10 +27,10 @@
 
     <div class="w-3/5">
         <p class="text-xl font-bold py-1.5 w-min px-4 bg-ac-light-green rounded-full -rotate-3 -ml-4 -mb-3"> Problem </p>
-        <p class="mb-5 bg-white/50 p-5 rounded-lg"> Nutrient-dense foods have become less affordable throughout the years; prices have gone up faster than wages, contributing to inflation inequality. This creates a heavier burden for low-income households, making healthy diets inaccessible. </p>
+        <p class="mb-5 bg-white p-5 rounded-lg"> Nutrient-dense foods have become less affordable throughout the years; prices have gone up faster than wages, contributing to inflation inequality. This creates a heavier burden for low-income households, making healthy diets inaccessible. </p>
 
         <p class="text-xl font-bold py-1.5 w-min px-4 bg-ac-light-green rounded-full -rotate-3 -ml-4 -mb-3"> Solution </p>
-        <div class="mb-5 bg-white/50 p-5 rounded-lg">
+        <div class="mb-5 bg-white p-5 rounded-lg">
             <p class="pb-2"> This study aims to use data science to quantify the affordability of nutrient-dense foods throughout the years. In particular, we will compare the trends of food prices against the consumer price index of households in NCR, which refers to the average spendings of households on consumer goods, over time. </p>
             <p> We will gather retail prices and Consumer Price Index (CPI) data, and then: </p>
             <ul class="list-disc pl-8 pb-2">

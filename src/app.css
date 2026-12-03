@@ -22,6 +22,9 @@
 	--color-ac-light-moss-green : #F9F7DA;
 	--color-ac-moss-green: #EBEFD7;
 	--color-ac-dark-moss-green: #B4AE99;
+
+	--color-rq-one: #7daaff;
+	--color-rq-three: #26be2f;
 }
 
 @layer base {

@@ -1,20 +1,4 @@
 <script lang=ts> 
-    import Uparrow from '$lib/assets/uparrow.svelte';
-	import Downarrow from '$lib/assets/downarrow.svelte';
-    let expanded = $state({
-        desc: false,
-        proc: false,
-        method: false,
-        size: false,
-        preproc: false
-    });
-
-    type Section = keyof typeof expanded;
-
-    function expandSection(section: Section) {
-        expanded[section] = !expanded[section];
-    }
-
     let tabs = ['About the Dataset', 'Data Collection', 'Preprocessing', 'Final Datasets'];
     let activeTab = $state('About the Dataset');
 

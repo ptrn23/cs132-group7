@@ -22,7 +22,7 @@
                     <p> > 0.05, <span class="text-red-600 font-bold"> FAIL TO REJECT NULL! </span> </p>
                 </div>
                 
-                <div class="rounded-lg p-5 bg-ac-turquoise">
+                <div class="rounded-lg p-5 bg-rq-one">
                     <p class="text-ac-white font-bold"> The inflation rate and absolute price of nutrient-dense foods in the NCR is not higher than that of calorie-dense foods (≤) </p>
                 </div>
             </div>
@@ -64,7 +64,7 @@
                     <p> &lt; 0.05, <span class="text-green-600 font-bold"> REJECT NULL! </span> </p>
                 </div>
                 
-                <div class="rounded-lg p-5 bg-ac-turquoise">
+                <div class="rounded-lg p-5 bg-rq-three">
                     <p class="text-ac-white font-bold"> The affordability gap ratio has increased from 2020 to 2026, so there is evidence of restricted access to nutrient-dense foods for the urban poor (>). </p>
                 </div>
             </div>
