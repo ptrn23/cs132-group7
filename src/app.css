@@ -19,6 +19,9 @@
     --color-ac-pink: #f48fb1;
 	--color-ac-light-green: #C1E1C1;
 	--color-ac-turquoise: #15a96d;
+	--color-ac-light-moss-green : #F9F7DA;
+	--color-ac-moss-green: #EBEFD7;
+	--color-ac-dark-moss-green: #B4AE99;
 }
 
 @layer base {

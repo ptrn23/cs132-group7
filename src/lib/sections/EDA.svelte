@@ -74,7 +74,7 @@
             </div>
         </div>
 
-        <p class="text-lg font-semibold pb-3"> In A Nutshell </p>
+        <p class="text-xl font-bold py-1.5 w-1/6 text-center px-4 bg-ac-light-pink rounded-full -rotate-3 -ml-4 -mb-3"> In a Nutshell </p>
         <img src={Nutshell} alt="Nutshell Plot" class="rounded-lg pb-3"/>
     </div>
 </section>

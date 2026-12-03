@@ -23,10 +23,10 @@
     }
 </script>
 
-<section id="data" class="pb-5">
+<section id="data" class="">
     <div class="flex gap-x-5 w-full mb-5 justify-center">
         {#each tabs as tab}
-            <button class="{activeTab == tab ? 'bg-ac-pink' : 'bg-ac-light-pink'} text-lg font-semibold rounded-lg p-2 px-5 hover:bg-ac-pink/75" onclick={() => handleTabClick(tab)}> 
+            <button class="{activeTab == tab ? 'border border-white border-3' : ''} bg-ac-light-pink text-lg font-semibold rounded-lg p-2 px-5 hover:bg-ac-pink/75" onclick={() => handleTabClick(tab)}> 
                 <p> {tab} </p>
             </button>
         {/each}

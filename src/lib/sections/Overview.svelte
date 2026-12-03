@@ -7,8 +7,8 @@
 </script>
 
 <section id="overview" class="pb-5">
-    <p class="text-4xl font-bold"> Health is Wealth </p>
-    <p class="text-xl font-semibold pb-3"> Analyzing the Affordability of Nutrient-Dense Foods Against the Inflation Inequality in the National Capital Region (2020-2026) </p>
+    <p class="text-5xl font-extrabold text-center"> Health is Wealth </p>
+    <p class="text-2xl font-semibold pb-3 px-40 text-center"> Analyzing the Affordability of Nutrient-Dense Foods Against the Inflation Inequality in the National Capital Region (2020-2026) </p>
 </section>
 
 <section id="" class="pb-5 flex">
@@ -43,7 +43,7 @@
         </div>
 </section>
 
-<Divider />
+<!-- <Divider />
 
 <section id="objectives">
     <p class="text-xl font-bold mb-3 py-1.5 w-min px-4 bg-ac-light-pink rounded-full"> Objectives </p>
@@ -52,4 +52,4 @@
         <Card color="bg-ac-light-pink" text="To determine whether the rising prices of fresh produce unevenly affect food accessibility and affordability among Bottom 30% Income Households compared with the rest of All Income Households"/>
         <Card text="To quantify the nutritional “price penalty” by modeling the ratio of nutrient-dense food prices to calorie-dense staple prices"/>
     </div>
-</section>
+</section> -->
