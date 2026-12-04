@@ -20,14 +20,14 @@
         {#if activeTab == 'About the Dataset'}
             <p class=""> This project will use two types of datasets: </p>
             <ul class="list-disc pl-8 pb-2">
-                <li> retail prices dataset (tracking absolute ₱/kg for Cereals, Rootcrops, Fruits, Leafy Vegetables, and Fruit Vegetables) </li>
-                <li> Consumer Price Index dataset (tracking inflation indices for Bottom 30% and All Income households) </li>
+                <li> <span class="font-bold"> Retail Prices </span> dataset (tracking absolute ₱/kg for Cereals, Rootcrops, Fruits, Leafy Vegetables, and Fruit Vegetables) </li>
+                <li> <span class="font-bold"> Consumer Price Index </span> dataset (tracking inflation indices for Bottom 30% and All Income households) </li>
             </ul>
         {/if}
 
         {#if activeTab == 'Data Collection'}
-            <p> All data was acquired through OpenStat, the open data portal managed by the Philippine Statistics Authority (PSA). </p>
-            <p> The PSA conducts and collects all national censuses and surveys for their data. For this project, we isolated the scope of the datasets to cover specific food groups and to only cover the NCR. </p>
+            <p> All data was acquired through <span class="font-bold"> OpenStat </span>, the open data portal managed by the Philippine Statistics Authority (PSA). </p>
+            <p> The PSA conducts and collects all national censuses and surveys for their data. For this project, we isolated the scope of the datasets to cover <span class="font-bold"> specific food groups </span> and to only cover the <span class="font-bold"> NCR </span>. </p>
     
             <p class="pl-2"> Calorie-dense Food </p>
             <ol class="list-decimal pl-8 pb-2"> 
@@ -48,7 +48,7 @@
                 <li> <a class="text-blue-500 underline" href="https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__PI__CPI__2018NEW/0012M4ACP22.px/?rxid=cf799e95-a36e-4896-b860-e6412f6b3108"> Consumer Price Index for All Income Households by Commodity Group (2018=100): January 2018 - August 2026 </a> </li>
             </ol>
 
-            <p> Size before preprocessing </p>
+            <p class="font-bold"> Size before preprocessing </p>
             <ul class="list-disc pb-2 pl-8"> 
                 <li> Date: January 2018 - August 2026 (monthly) </li>
                 <li> Region: 120 regional areas in the Philippines (including Philippines, cities, and provinces) </li>
@@ -69,7 +69,7 @@
         {/if}
 
         {#if activeTab == 'Preprocessing'}
-            <p> Preprocessing for retail prices dataset </p>
+            <p class="font-bold"> Preprocessing for retail prices dataset </p>
         <ol class="list-decimal pl-8">
             <li> filter the Geolocation column to be ..NCR - National Capital Region only </li>
             <li> drop the columns for 2018 January to 2019 Annual </li>
@@ -123,7 +123,7 @@
                 </table>
             </div>
 
-        <p> Preprocessing for Consumer Price Index dataset </p>
+        <p class="font-bold"> Preprocessing for Consumer Price Index dataset </p>
         <ol class="list-decimal pl-8">
             <li> filter the Geolocation column to be NCR only </li>
             <li> drop the columns for 2018 Jan to 2019 Ave </li>
@@ -223,7 +223,7 @@
                 </table>
             </div>
 
-            <p> Size after preprocessing </p>
+            <p class="font-bold"> Size after preprocessing </p>
             <ul class="list-disc pb-3 pl-8"> 
                 <li> Date: January 2020 - August 2026 (monthly) </li>
                 <li> Region: National Capital Region (NCR) </li>
